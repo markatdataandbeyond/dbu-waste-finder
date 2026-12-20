@@ -1,4 +1,6 @@
 # DBU Waste Finder MCP (MIT)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-markatdataandbeyond-dbu-waste-finder-18d06d3d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-markatdataandbeyond-dbu-waste-finder-18d06d3d)
+
 Ask Claude/Cursor "why did our Databricks bill jump on Tuesday?" and "fix it" — answered from your own
 **system tables**, read-only, and returned as a **diff to your Databricks Asset Bundle**, never applied.
 
